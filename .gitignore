@@ -1,0 +1,21 @@
+# Fichiers temporaires
+*.retry
+*.swp
+*~
+
+# Fichiers sensibles
+vault_pass.txt
+*.vault
+secrets/
+
+# Environnements virtuels Python
+venv/
+.venv/
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# test directory
+tests/
